@@ -342,6 +342,15 @@ section:first-of-type {
   box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
 }
 
+.proyecto-galeria-single {
+  grid-template-columns: minmax(0, 360px);
+  justify-content: center;
+}
+
+.proyecto-galeria-single img {
+  height: 220px;
+}
+
 #ProyectosPersonales iframe {
   width: 100%;
   max-width: 560px;
